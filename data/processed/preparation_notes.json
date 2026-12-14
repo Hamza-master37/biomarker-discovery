@@ -1,0 +1,16 @@
+{
+  "dataset": "PXD008408",
+  "quantitative_source": "data sheet 1.xlsx — Table S6",
+  "clinical_source": "data sheet 1.xlsx — Table S1",
+  "patients": 8,
+  "samples": 16,
+  "proteins": 299,
+  "normalization": "Equal column sums in S6, consistent with reported TAS. No additional normalization applied.",
+  "aggregation": "Median of I/II/III within each block, then median of three blocks per sample. Project choice, not an explicitly documented reproduction of the article's aggregation.",
+  "name_correction": {
+    "BTUM_15C_2-I.1": "BTUM_15C_2-II"
+  },
+  "correction_evidence": "Previously verified in the exploration notebook: S6 values are proportional to original 15C1_2-II.wiff across 299 proteins.",
+  "transformation": "log2 after aggregation, without pseudocount",
+  "analysis_design": "Eight paired patients; 16 tissue samples"
+}

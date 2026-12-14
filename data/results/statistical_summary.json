@@ -1,0 +1,305 @@
+{
+  "tissue_classification": {
+    "five_protein_model": {
+      "selection_by_held_out_patient": {
+        "11": [
+          "P31949",
+          "P05387",
+          "P61978",
+          "P08123",
+          "P02452"
+        ],
+        "12": [
+          "P14174",
+          "P31949",
+          "P08123",
+          "P05387",
+          "P61978"
+        ],
+        "15": [
+          "P08123",
+          "P02452",
+          "P04264",
+          "P07602",
+          "P13645"
+        ],
+        "19": [
+          "P14174",
+          "P31949",
+          "P08123",
+          "P05387",
+          "P61978"
+        ],
+        "20": [
+          "P14174",
+          "P31949",
+          "P08123",
+          "P05387",
+          "P61978"
+        ],
+        "5": [
+          "P14174",
+          "P08123",
+          "P62805",
+          "P07602",
+          "P02452"
+        ],
+        "7": [
+          "P08123",
+          "P04264",
+          "P62805",
+          "P07602",
+          "P02452"
+        ],
+        "8": [
+          "P08123",
+          "P07602",
+          "P04264",
+          "P02452",
+          "P13645"
+        ]
+      },
+      "selection_counts": {
+        "P08123": 8,
+        "P02452": 5,
+        "P31949": 4,
+        "P05387": 4,
+        "P61978": 4,
+        "P14174": 4,
+        "P07602": 4,
+        "P04264": 3,
+        "P13645": 2,
+        "P62805": 2
+      },
+      "correct_by_tissue": {
+        "BTIS": 7,
+        "BTUM": 7
+      },
+      "predictions": [
+        {
+          "Sample": "11C",
+          "patient_id": "11",
+          "groupe": "BTUM",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "11P",
+          "patient_id": "11",
+          "groupe": "BTIS",
+          "prediction": "BTIS"
+        },
+        {
+          "Sample": "19C",
+          "patient_id": "19",
+          "groupe": "BTUM",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "19P",
+          "patient_id": "19",
+          "groupe": "BTIS",
+          "prediction": "BTIS"
+        },
+        {
+          "Sample": "20C",
+          "patient_id": "20",
+          "groupe": "BTUM",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "20P",
+          "patient_id": "20",
+          "groupe": "BTIS",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "12C",
+          "patient_id": "12",
+          "groupe": "BTUM",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "12P",
+          "patient_id": "12",
+          "groupe": "BTIS",
+          "prediction": "BTIS"
+        },
+        {
+          "Sample": "15C",
+          "patient_id": "15",
+          "groupe": "BTUM",
+          "prediction": "BTIS"
+        },
+        {
+          "Sample": "15P",
+          "patient_id": "15",
+          "groupe": "BTIS",
+          "prediction": "BTIS"
+        },
+        {
+          "Sample": "7C",
+          "patient_id": "7",
+          "groupe": "BTUM",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "7P",
+          "patient_id": "7",
+          "groupe": "BTIS",
+          "prediction": "BTIS"
+        },
+        {
+          "Sample": "5C",
+          "patient_id": "5",
+          "groupe": "BTUM",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "5P",
+          "patient_id": "5",
+          "groupe": "BTIS",
+          "prediction": "BTIS"
+        },
+        {
+          "Sample": "8C",
+          "patient_id": "8",
+          "groupe": "BTUM",
+          "prediction": "BTUM"
+        },
+        {
+          "Sample": "8P",
+          "patient_id": "8",
+          "groupe": "BTIS",
+          "prediction": "BTIS"
+        }
+      ]
+    },
+    "correct_by_tissue": {
+      "BTIS": 7,
+      "BTUM": 7
+    },
+    "predictions": [
+      {
+        "Sample": "11C",
+        "patient_id": "11",
+        "groupe": "BTUM",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "11P",
+        "patient_id": "11",
+        "groupe": "BTIS",
+        "prediction": "BTIS"
+      },
+      {
+        "Sample": "19C",
+        "patient_id": "19",
+        "groupe": "BTUM",
+        "prediction": "BTIS"
+      },
+      {
+        "Sample": "19P",
+        "patient_id": "19",
+        "groupe": "BTIS",
+        "prediction": "BTIS"
+      },
+      {
+        "Sample": "20C",
+        "patient_id": "20",
+        "groupe": "BTUM",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "20P",
+        "patient_id": "20",
+        "groupe": "BTIS",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "12C",
+        "patient_id": "12",
+        "groupe": "BTUM",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "12P",
+        "patient_id": "12",
+        "groupe": "BTIS",
+        "prediction": "BTIS"
+      },
+      {
+        "Sample": "15C",
+        "patient_id": "15",
+        "groupe": "BTUM",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "15P",
+        "patient_id": "15",
+        "groupe": "BTIS",
+        "prediction": "BTIS"
+      },
+      {
+        "Sample": "7C",
+        "patient_id": "7",
+        "groupe": "BTUM",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "7P",
+        "patient_id": "7",
+        "groupe": "BTIS",
+        "prediction": "BTIS"
+      },
+      {
+        "Sample": "5C",
+        "patient_id": "5",
+        "groupe": "BTUM",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "5P",
+        "patient_id": "5",
+        "groupe": "BTIS",
+        "prediction": "BTIS"
+      },
+      {
+        "Sample": "8C",
+        "patient_id": "8",
+        "groupe": "BTUM",
+        "prediction": "BTUM"
+      },
+      {
+        "Sample": "8P",
+        "patient_id": "8",
+        "groupe": "BTIS",
+        "prediction": "BTIS"
+      }
+    ]
+  },
+  "status": "success",
+  "n_patients": 8,
+  "n_proteins_tested": 299,
+  "test": "Two-sided paired t-test on log2 abundances",
+  "implementation": "One-sample t-test of paired differences against zero",
+  "multiple_testing": "Benjamini-Hochberg across all 299 proteins",
+  "alpha": 0.05,
+  "n_p_below_alpha_uncorrected": 74,
+  "n_significant_bh": 0,
+  "candidate_rule": "BH-adjusted p-value < alpha; no effect-size threshold",
+  "confidence_intervals": "Pointwise 95% intervals for mean paired log2 differences; not adjusted for multiple comparisons.",
+  "limitations": [
+    "Exploratory analysis based on eight paired patients.",
+    "The t-test assumes approximately normal patient-level differences and independence between patients; these are not established by the input checks.",
+    "BH control relies on independence or suitable positive dependence between tests; arbitrary dependence is not covered.",
+    "Aggregation uses the project's two-stage median procedure.",
+    "BH is not the permutation-based FDR procedure used in the article.",
+    "Statistical significance is not clinical biomarker validation.",
+    "Tissue classification has only been evaluated internally on eight patients."
+  ],
+  "output_files": {
+    "all_results": "C:\\Users\\4B TECHNOLOGY\\Desktop\\Master d'excellence\\s3\\ia agentique\\Projet_Biomarker_Discovery\\data\\results\\statistical_validation.csv",
+    "candidates": "C:\\Users\\4B TECHNOLOGY\\Desktop\\Master d'excellence\\s3\\ia agentique\\Projet_Biomarker_Discovery\\data\\results\\candidate_biomarkers.csv",
+    "summary": "C:\\Users\\4B TECHNOLOGY\\Desktop\\Master d'excellence\\s3\\ia agentique\\Projet_Biomarker_Discovery\\data\\results\\statistical_summary.json"
+  }
+}
